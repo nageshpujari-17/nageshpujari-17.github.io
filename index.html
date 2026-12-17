@@ -69,9 +69,12 @@
     <div class="lead-head">
       <h2>Lavan School: AI school improvement platform</h2>
       <div>
-        <p class="role">Generative AI Engineer</p>
-        <p>School leaders in England upload their policies, reports and monitoring notes. The platform finds the relevant evidence and drafts self-evaluations, gap analyses, improvement priorities and lesson plans, aligned to the Ofsted inspection toolkit.</p>
+        <p class="role">Full-stack developer and AI engineer</p>
+        <p>School leaders in England upload their policies, reports and monitoring notes. The platform finds the relevant evidence and drafts self-evaluations, gap analyses, improvement priorities and lesson plans, aligned to the Ofsted inspection toolkit. I worked on both the full-stack development and the AI integration.</p>
       </div>
+    </div>
+    <div class="feature">
+      <h3>AI integration</h3>
     </div>
     <ol class="flow" aria-label="How a draft is produced">
       <li><strong>Evidence in</strong>Documents and monitoring records are split into chunks</li>
@@ -80,13 +83,20 @@
       <li><strong>Draft</strong>Claude writes from those chunks and streams to the screen</li>
       <li><strong>Review</strong>Every output is marked as a draft for senior leaders to check</li>
     </ol>
-    <div class="work">
+    <div class="work two">
       <div><h4>20+ prompt workflows</h4><p>Designed system and task prompts for Claude, each with its own role, rules and output format.</p></div>
       <div><h4>Hallucination controls</h4><p>Claude writes only what the evidence supports, names gaps instead of filling them, and never names staff or pupils or awards a grade.</p></div>
       <div><h4>Criteria testing</h4><p>Official grade descriptors go into the prompt, and each criterion comes back as met, partial or missing.</p></div>
       <div><h4>Structured output</h4><p>Ranked priorities and timed action plans return as JSON against defined schemas, with tolerant parsing.</p></div>
-      <div><h4>Streaming responses</h4><p>Drafts appear as they are written, using Server-Sent Events into a React interface.</p></div>
-      <div><h4>The backend around it</h4><p>JWT authentication, role-based access, S3 document storage, SES email and Word report generation.</p></div>
+    </div>
+    <div class="feature">
+      <h3>Full-stack development</h3>
+    </div>
+    <div class="work two">
+      <div><h4>Backend features</h4><p>Built in NestJS and TypeScript, on PostgreSQL with Prisma.</p></div>
+      <div><h4>Secure access</h4><p>JWT authentication and role-based access, with each school's data kept separate.</p></div>
+      <div><h4>Documents and reports</h4><p>Evidence files stored in AWS S3, Word report generation, and email through AWS SES.</p></div>
+      <div><h4>Streaming interface</h4><p>Drafts appear in the React interface as they are written, using Server-Sent Events.</p></div>
     </div>
     <p class="stack"><b>AI used</b> Claude, RAG, Voyage AI embeddings, pgvector search, prompt engineering<br><b>Built with</b> NestJS, TypeScript, PostgreSQL, Prisma, React, AWS S3 and SES</p>
   </div>

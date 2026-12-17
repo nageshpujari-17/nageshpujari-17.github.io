@@ -187,3 +187,5 @@ footer{padding-block:1.75rem;font-size:1rem}
 }
 @media(max-width:860px){.orbit li{font-size:.9rem;padding:.45rem .65rem}}
 @media(max-width:640px){.hero::before{-webkit-mask:linear-gradient(transparent 45%,#000);mask:linear-gradient(transparent 45%,#000)}}
+@media(min-width:641px){.work.two{grid-template-columns:1fr 1fr}}
+#projects .flow{margin-top:2rem}
