@@ -94,21 +94,6 @@ export const projects: Project[] = [
     tech: ['WordPress', 'PHP', 'ACF', 'JavaScript', 'HTML', 'CSS'],
   },
   {
-    title: 'Book Store Web App',
-    art: 'bookStore',
-    groups: ['full'],
-    summary:
-      'A MERN book store with user authentication, APIs documented and tested in Postman, and a responsive React frontend.',
-    tech: ['MongoDB', 'Express', 'React', 'Node.js', 'Postman'],
-  },
-  {
-    title: 'E-Plant House',
-    art: 'plantHouse',
-    groups: ['full'],
-    summary: 'An e-commerce website for buying plants online.',
-    tech: ['HTML', 'CSS', 'JavaScript', 'PHP'],
-  },
-  {
     title: 'Fast Food E-commerce Website',
     art: 'fastFood',
     groups: ['cms'],
@@ -132,5 +117,20 @@ export const projects: Project[] = [
     summary:
       'A Flask app that predicts customer churn with 92% accuracy, on a dataset of 7,044 entries and 21 features.',
     tech: ['Python', 'Flask'],
+  },
+  {
+    title: 'Book Store Web App',
+    art: 'bookStore',
+    groups: ['full'],
+    summary:
+      'A MERN book store with user authentication, APIs documented and tested in Postman, and a responsive React frontend.',
+    tech: ['MongoDB', 'Express', 'React', 'Node.js', 'Postman'],
+  },
+  {
+    title: 'E-Plant House',
+    art: 'plantHouse',
+    groups: ['full'],
+    summary: 'An e-commerce website for buying plants online.',
+    tech: ['HTML', 'CSS', 'JavaScript', 'PHP'],
   },
 ];
