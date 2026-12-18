@@ -23,16 +23,6 @@ export const projectArt = {
       <path className="h" d="M250 26l3 9 9 3-9 3-3 9-3-9-9-3 9-3z" />
     </>
   ),
-  debtPlatform: (
-    <>
-      <rect className="s" x="80" y="30" width="160" height="92" rx="8" />
-      <path className="s" d="M80 52h160" />
-      <rect className="f" x="94" y="64" width="26" height="46" rx="3" />
-      <path className="s" d="M134 70h90M134 87h66M134 104h78" />
-      <circle className="h" cx="91" cy="41" r="3" />
-      <circle className="h" cx="102" cy="41" r="3" />
-    </>
-  ),
   carpeDiem: (
     <>
       <path className="s" strokeDasharray="2 9" d="M66 112c40-60 70 20 108-26s40-30 64-26" />

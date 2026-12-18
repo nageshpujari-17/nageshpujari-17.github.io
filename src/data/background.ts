@@ -103,7 +103,7 @@ export const skills: { title: string; text: string }[] = [
   },
   {
     title: 'Cloud and tools',
-    text: 'AWS S3 and SES, Docker, Git, GitHub, GitLab, Postman, Figma, VS Code, Zendesk, LearnWorlds',
+    text: 'AWS S3 and SES, Git, GitHub, GitLab, Postman, Figma, VS Code, Zendesk, LearnWorlds',
   },
   {
     title: 'Fundamentals',

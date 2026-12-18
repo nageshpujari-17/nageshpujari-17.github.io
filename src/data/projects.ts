@@ -44,23 +44,9 @@ export const projects: Project[] = [
     tech: ['NestJS', 'TypeScript', 'PostgreSQL', 'pgvector', 'Prisma', 'React', 'AWS'],
   },
   {
-    title: 'Debt Collection Platform',
-    art: 'debtPlatform',
-    groups: ['full'],
-    summary:
-      'A client app and an admin app on one shared API. Admins import and track cases, manage clients and tasks, and review reports.',
-    contributions: [
-      'Built the REST API with JWT authentication, role-based access, invitations, password resets and Swagger documentation.',
-      'Added case import and export from XLSX files, including Dutch column headers.',
-      'Integrated AWS S3 storage and email delivery, and containerised the backend with Docker.',
-      'Developed the admin app: statistics dashboard, filters, client, case and task management, and reports.',
-    ],
-    tech: ['NestJS', 'TypeScript', 'PostgreSQL', 'TypeORM', 'React', 'Vite', 'Tailwind CSS', 'Docker'],
-  },
-  {
     title: 'CarpeDiem Tours',
     art: 'carpeDiem',
-    groups: ['full'],
+    groups: ['full', 'cms'],
     summary: 'Ongoing development for a tour booking platform covering multiple European destinations.',
     contributions: [
       'Redesigned the homepage, about, collection and product pages with responsive components.',
@@ -68,6 +54,44 @@ export const projects: Project[] = [
       'Developed activity logging for user interactions, bookings and admin actions.',
     ],
     tech: ['Next.js', 'React', 'TypeScript', 'MongoDB', 'Payload CMS', 'Tailwind CSS'],
+  },
+  {
+    title: 'Paris Ghost Tours',
+    art: 'ghostTours',
+    groups: ['cms'],
+    summary:
+      'A custom WordPress theme built from scratch, turning Figma designs into responsive landing and contact pages. Reusable ACF sections let the team edit content from the dashboard.',
+    tech: ['WordPress', 'PHP', 'ACF', 'JavaScript', 'HTML', 'CSS'],
+  },
+  {
+    title: 'Debt Collection Website',
+    art: 'debtWebsite',
+    groups: ['cms'],
+    summary:
+      'A multilingual Craft CMS website for debt recovery services. Admins update the Home, Pricing, Region and Country pages from the dashboard, with no code changes.',
+    contributions: [
+      'Built the new UI design in Twig and Tailwind CSS, with dynamic region and country pages and country flags.',
+      'Extended the CMS structure: added new entry types and fields in the Craft admin, and reorganised entries so editors can manage content easily.',
+      'Set up contact form emails, cookie consent with preferences, and Google Tag Manager.',
+      'Improved SEO with schema markup, meta tags and cleaner country page URLs.',
+    ],
+    tech: ['Craft CMS', 'Twig', 'Tailwind CSS', 'PHP', 'MySQL'],
+  },
+  {
+    title: 'Stand Together Platform',
+    art: 'standTogether',
+    groups: ['cms'],
+    summary:
+      'A customised support and learning platform, with a scripted landing page, responsive layouts and better-organised content.',
+    tech: ['Zendesk', 'LearnWorlds', 'JavaScript'],
+  },
+  {
+    title: 'WordPress Business Websites',
+    art: 'businessSites',
+    groups: ['cms'],
+    summary:
+      'Custom themes built from Figma designs, with editable ACF sections and cross-browser support on desktop and mobile.',
+    tech: ['WordPress', 'PHP', 'ACF', 'JavaScript', 'HTML', 'CSS'],
   },
   {
     title: 'Book Store Web App',
@@ -85,43 +109,11 @@ export const projects: Project[] = [
     tech: ['HTML', 'CSS', 'JavaScript', 'PHP'],
   },
   {
-    title: 'Paris Ghost Tours',
-    art: 'ghostTours',
-    groups: ['cms'],
-    summary:
-      'A custom WordPress theme built from scratch, turning Figma designs into responsive landing and contact pages. Reusable ACF sections let the team edit content from the dashboard.',
-    tech: ['WordPress', 'PHP', 'ACF', 'JavaScript', 'HTML', 'CSS'],
-  },
-  {
-    title: 'Debt Collection Website',
-    art: 'debtWebsite',
-    groups: ['cms'],
-    summary:
-      'A Craft CMS site for debt recovery services, with reusable components and a content structure that scales across continent and country pages.',
-    tech: ['Craft CMS', 'Twig'],
-  },
-  {
-    title: 'Stand Together Platform',
-    art: 'standTogether',
-    groups: ['cms'],
-    summary:
-      'A customised support and learning platform, with a scripted landing page, responsive layouts and better-organised content.',
-    tech: ['Zendesk', 'LearnWorlds', 'JavaScript'],
-  },
-  {
     title: 'Fast Food E-commerce Website',
     art: 'fastFood',
     groups: ['cms'],
     summary: 'A responsive online store with product catalog, shopping cart and checkout.',
     tech: ['WordPress', 'WooCommerce', 'ShopPress', 'Elementor', 'Kata theme'],
-  },
-  {
-    title: 'WordPress Business Websites',
-    art: 'businessSites',
-    groups: ['cms'],
-    summary:
-      'Custom themes built from Figma designs, with editable ACF sections and cross-browser support on desktop and mobile.',
-    tech: ['WordPress', 'PHP', 'ACF', 'JavaScript', 'HTML', 'CSS'],
   },
   {
     title: 'Voice-Based Mobile Phone Brand Identification',
